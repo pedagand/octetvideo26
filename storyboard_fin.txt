@@ -1,0 +1,3 @@
+voix/danser.wav scenes/question_algo.jpg
+voix/rythmes_euclidiens.wav scenes/toussaint.jpg
+bruitages/bossa.wav

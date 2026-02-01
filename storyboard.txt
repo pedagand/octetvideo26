@@ -1,0 +1,119 @@
+voix/splits/01_4.26_6.08.wav scenes/desordre_16.jpg
+
+voix/splits/02_8.44_10.48.wav scenes/desordre_12_4.jpg
+
+voix/splits/03_12.45_14.26.wav scenes/pile_12_4.jpg
+voix/splits/04_17.01_19.78.wav
+voix/splits/05_35.72_37.62.wav
+voix/splits/06_40.00_43.93.wav
+voix/splits/07_45.51_46.51.wav
+
+bruitages/claquement.wav scenes/pile_8_4_4.jpg
+
+bruitages/claquement.wav scenes/pile_4_4_4_4.jpg
+
+voix/splits/08_48.69_49.50.wav scenes/etape_4x4_00.jpg
+voix/splits/09_52.32_52.60.wav scenes/etape_4x4_01.jpg
+bruitages/handclap.wav
+voix/splits/10_52.60_52.75.wav scenes/etape_4x4_02.jpg
+voix/splits/11_52.75_53.18.wav scenes/etape_4x4_03.jpg
+voix/splits/12_53.18_53.38.wav scenes/etape_4x4_04.jpg
+voix/splits/13_53.28_53.66.wav scenes/etape_4x4_05.jpg
+bruitages/handclap.wav
+voix/splits/14_53.66_53.88.wav scenes/etape_4x4_06.jpg
+voix/splits/15_53.88_54.11.wav scenes/etape_4x4_07.jpg
+voix/splits/16_54.11_54.47.wav scenes/etape_4x4_08.jpg
+voix/splits/17_54.47_54.79.wav scenes/etape_4x4_09.jpg
+bruitages/handclap.wav
+voix/splits/18_56.60_56.79.wav scenes/etape_4x4_10.jpg
+voix/splits/19_56.79_56.97.wav scenes/etape_4x4_11.jpg
+voix/splits/20_56.97_57.54.wav scenes/etape_4x4_12.jpg
+voix/splits/21_59.90_60.12.wav scenes/etape_4x4_13.jpg
+bruitages/handclap.wav
+voix/splits/22_60.12_60.85.wav scenes/etape_4x4_14.jpg
+voix/splits/23_60.85_62.49.wav scenes/etape_4x4_15.jpg
+voix/splits/24_63.52_64.34.wav scenes/etape_4x4_16.jpg
+
+voix/splits/25_64.93_69.37.wav scenes/desordre_13_3.jpg
+
+bruitages/claquement.wav scenes/pile_13_3.jpg
+bruitages/claquement.wav scenes/pile_10_3_3.jpg
+bruitages/claquement.wav scenes/pile_7_3_3_3.jpg
+bruitages/claquement.wav scenes/pile_4_3_3_3_3.jpg
+bruitages/claquement.wav scenes/pile_1_3_3_3_3_3.jpg
+voix/splits/26_70.33_75.37.wav
+
+voix/splits/27_75.37_76.99.wav scenes/etape_5x3+1_00.jpg
+bruitages/bassdrum.wav scenes/etape_5x3+1_01.jpg
+bruitages/clic.wav scenes/etape_5x3+1_02.jpg
+bruitages/clic.wav scenes/etape_5x3+1_03.jpg
+bruitages/clic.wav scenes/etape_5x3+1_04.jpg
+bruitages/clic.wav scenes/etape_5x3+1_05.jpg
+bruitages/bassdrum.wav scenes/etape_5x3+1_06.jpg
+bruitages/clic.wav scenes/etape_5x3+1_07.jpg
+bruitages/clic.wav scenes/etape_5x3+1_08.jpg
+bruitages/clic.wav scenes/etape_5x3+1_09.jpg
+bruitages/clic.wav scenes/etape_5x3+1_10.jpg
+bruitages/bassdrum.wav scenes/etape_5x3+1_11.jpg
+bruitages/clic.wav scenes/etape_5x3+1_12.jpg
+bruitages/clic.wav scenes/etape_5x3+1_13.jpg
+bruitages/clic.wav scenes/etape_5x3+1_14.jpg
+bruitages/clic.wav scenes/etape_5x3+1_15.jpg
+bruitages/clic.wav scenes/etape_5x3+1_16.jpg
+
+
+voix/splits/28_79.54_81.44.wav scenes/surprise.jpg
+
+voix/splits/29_86.58_87.07.wav scenes/desordre_vert.jpg
+voix/splits/30_90.16_92.24.wav scenes/desordre_11_5.jpg
+voix/splits/31_94.26_95.64.wav 
+voix/splits/32_96.82_97.67.wav 
+
+bruitages/claquement.wav scenes/pile_11_5.jpg
+bruitages/claquement.wav scenes/pile_6_5_5.jpg
+bruitages/claquement.wav scenes/pile_1_5_5_5.jpg
+voix/splits/33_100.58_102.25.wav
+
+voix/splits/34_108.58_110.56.wav scenes/etape_3x5+1_00.jpg
+bruitages/midtom.wav scenes/etape_3x5+1_01.jpg
+bruitages/clic.wav scenes/etape_3x5+1_02.jpg
+bruitages/clic.wav scenes/etape_3x5+1_03.jpg
+bruitages/midtom.wav scenes/etape_3x5+1_04.jpg
+bruitages/clic.wav scenes/etape_3x5+1_05.jpg
+bruitages/clic.wav scenes/etape_3x5+1_06.jpg
+bruitages/clic.wav scenes/etape_3x5+1_07.jpg
+bruitages/midtom.wav scenes/etape_3x5+1_08.jpg
+bruitages/clic.wav scenes/etape_3x5+1_09.jpg
+bruitages/clic.wav scenes/etape_3x5+1_10.jpg
+bruitages/midtom.wav scenes/etape_3x5+1_11.jpg
+bruitages/clic.wav scenes/etape_3x5+1_12.jpg
+bruitages/clic.wav scenes/etape_3x5+1_13.jpg
+bruitages/midtom.wav scenes/etape_3x5+1_14.jpg
+bruitages/clic.wav scenes/etape_3x5+1_15.jpg
+bruitages/clic.wav scenes/etape_3x5+1_16.jpg
+
+voix/splits/35_110.68_119.18.wav scenes/desordre_9_7.jpg
+bruitages/claquement.wav scenes/pile_9_7.jpg
+bruitages/claquement.wav scenes/pile_2_7_7.jpg
+
+voix/splits/36_122.28_122.89.wav scenes/etape_2x7+2_00.jpg
+bruitages/rimshot.wav scenes/etape_2x7+2_01.jpg
+bruitages/clic.wav scenes/etape_2x7+2_02.jpg
+bruitages/rimshot.wav scenes/etape_2x7+2_03.jpg
+bruitages/clic.wav scenes/etape_2x7+2_04.jpg
+bruitages/rimshot.wav scenes/etape_2x7+2_05.jpg
+bruitages/clic.wav scenes/etape_2x7+2_06.jpg
+bruitages/rimshot.wav scenes/etape_2x7+2_07.jpg
+bruitages/clic.wav scenes/etape_2x7+2_08.jpg
+bruitages/clic.wav scenes/etape_2x7+2_09.jpg
+bruitages/rimshot.wav scenes/etape_2x7+2_10.jpg
+bruitages/clic.wav scenes/etape_2x7+2_11.jpg
+bruitages/rimshot.wav scenes/etape_2x7+2_12.jpg
+bruitages/clic.wav scenes/etape_2x7+2_13.jpg
+bruitages/rimshot.wav scenes/etape_2x7+2_14.jpg
+bruitages/clic.wav scenes/etape_2x7+2_15.jpg
+bruitages/clic.wav scenes/etape_2x7+2_16.jpg
+
+voix/splits/37_126.21_127.95.wav scenes/question_algo.jpg
+
+voix/splits/38_128.70_131.504.wav scenes/euclide.jpg
